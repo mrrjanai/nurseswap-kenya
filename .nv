@@ -1,0 +1,13 @@
+# Copy this file to .env and fill in your real Supabase project values
+# Find these in Supabase Dashboard > Project Settings > API
+
+VITE_SUPABASE_URL=https://YOUR-PROJECT-REF.supabase.co
+VITE_SUPABASE_ANON_KEY=your-anon-public-key
+
+# Email allowed to access /admin — must match the email of the account you log in with
+VITE_ADMIN_EMAIL=admin@example.com
+
+# M-Pesa details shown on the Payment page
+VITE_MPESA_NUMBER=0712345678
+VITE_MPESA_NAME=NurseSwap Kenya
+VITE_REGISTRATION_FEE=200
